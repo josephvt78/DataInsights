@@ -1,0 +1,13 @@
+column,dtype,missing_ratio,unique_values,outliers_iqr_count
+date,datetime64[ns],0.0,365,
+station,object,0.0,5,
+city,object,0.0,5,
+county,object,0.0,5,
+lat,float64,0.0,5,365
+lon,float64,0.0,5,0
+temp_max_C,float64,0.0,338,0
+temp_min_C,float64,0.0,328,0
+precip_mm,float64,0.0,93,0
+wind_kph,float64,0.0,268,10
+humidity_pct,int64,0.0,74,11
+conditions,object,0.0,9,
